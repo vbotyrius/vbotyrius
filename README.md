@@ -2,7 +2,7 @@
 
 Estudante de **Análise e Desenvolvimento de Sistemas** no Centro Universitário Senac (Santo Amaro), em transição de carreira para TI.
 
-Passei mais de 10 anos em ambientes críticos como UTI, pronto-socorro e Exército Brasileiro. Lá aprendi a trabalhar sob pressão, seguir protocolos rigorosos e registrar dados com precisão. Agora uso essa bagagem para construir software, principalmente na área da saúde, onde conheço de perto os problemas que os sistemas precisam resolver.
+Passei mais de 10 anos em ambientes críticos como UTI, pronto-socorro e Exército Brasileiro. Lá aprendi a trabalhar sob pressão, seguir protocolos rigorosos e registrar dados com precisão. Agora uso essa bagagem para construir software, com atenção a detalhes, responsabilidade com dados e foco em resolver problemas reais.
 
 ## 🛠️ Tecnologias
 - **Java** (lógica de programação, arrays, orientação a objetos em estudo)
@@ -18,7 +18,7 @@ Passei mais de 10 anos em ambientes críticos como UTI, pronto-socorro e Exérci
 - **[RackGuard](https://github.com/vbotyrius/rackguard-exaustao)**: dashboard web que simula o sistema de exaustão de emergência de um rack de servidores, aplicando portas lógicas (AND, OR, NOT). Exercício de faculdade (Senac), feito em HTML. [Ver demonstração](https://vbotyrius.github.io/rackguard-exaustao/)
 
 ## 🎯 Procuro
-Estágio em desenvolvimento, suporte técnico ou QA, com interesse especial em empresas de software de saúde.
+Estágio em desenvolvimento, suporte técnico ou QA, em qualquer segmento. Minha experiência na saúde é um diferencial, mas estou aberto a diferentes áreas da tecnologia.
 
 ## 📫 Contato
 [LinkedIn](https://linkedin.com/in/vinicius-botyrius)
