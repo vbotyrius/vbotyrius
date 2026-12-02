@@ -16,6 +16,8 @@ Passei mais de 10 anos em ambientes críticos como UTI, pronto-socorro e Exérci
 
 ## 🚀 Projetos
 - **[RackGuard](https://github.com/vbotyrius/rackguard-exaustao)**: dashboard web que simula o sistema de exaustão de emergência de um rack de servidores, aplicando portas lógicas (AND, OR, NOT). Exercício de faculdade (Senac), feito em HTML. [Ver demonstração](https://vbotyrius.github.io/rackguard-exaustao/)
+* [Sistema de Bilheteria - Parque de Diversões](https://github.com): aplicação em Java que automatiza o cálculo dinâmico de ingressos (descontos não cumulativos, acréscimos por demanda e promoções) e valida regras de segurança para brinquedos radicais.
+
 
 ## 🎯 Procuro
 Estágio em desenvolvimento, suporte técnico ou QA, em qualquer segmento. Minha experiência na saúde é um diferencial, mas estou aberto a diferentes áreas da tecnologia.
