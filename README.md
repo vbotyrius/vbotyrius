@@ -20,7 +20,7 @@ Passei mais de 10 anos em ambientes críticos como UTI, pronto-socorro e Exérci
 - **[Gerenciador Estatístico de Jogadores](https://github.com)**: aplicação modular em Java que utiliza arrays paralelos para cadastrar e analisar estatisticamente até 5.000 jogadores, calculando rankings, médias, filtros de desempenho e busca por nome.
 
 ## 🎯 Procuro
-Estágio em desenvolvimento, suporte técnico ou QA, em qualquer segmento. Minha experiência na saúde é um diferencial, mas estou aberto a diferentes áreas da tecnologia.
+Oportunidades de Estágio ou nível Júnior em desenvolvimento, banco de dados, suporte técnico ou QA, em qualquer segmento. Minha experiência na saúde é um diferencial, mas estou aberto a diferentes áreas da tecnologia.
 
 ## 📫 Contato
 [LinkedIn](https://linkedin.com/in/vinicius-botyrius)
